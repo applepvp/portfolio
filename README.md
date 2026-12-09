@@ -1,50 +1,29 @@
-# Portfolio Enzo Morelli
+# Portfolio — Enzo Morelli
 
-Portfolio professionnel d'Enzo Morelli — étudiant en BUT GEII à l'IUT de Tarbes.
+Portfolio professionnel d'Enzo Morelli, étudiant en 3e année de **BUT GEII** (parcours *Électricité et Maîtrise de l'Énergie*) à l'IUT de Tarbes et alternant chez **RTE** (Toulouse).
 
-## 🚀 Déploiement sur Vercel
+## Déploiement sur GitHub & Vercel
 
-1. Push ce dossier sur GitHub  
-2. Importer le repo sur [vercel.com](https://vercel.com)  
-3. **Framework Preset** : `Other`  
-4. **Root Directory** : `./` (ou le sous-dossier si nécessaire)  
-5. Cliquer **Deploy** — c'est tout !
+1. Créer un dépôt GitHub (ou pousser les modifications sur votre dépôt existant) :
+   ```bash
+   git init
+   git add .
+   git commit -m "Mise à jour portfolio BUT3 avec alternance RTE et animations"
+   git push -u origin main
+   ```
+2. Importer le dépôt sur [vercel.com](https://vercel.com)
+3. **Framework Preset** : `Other` (site statique HTML/CSS/JS)
+4. **Root Directory** : `./`
+5. Cliquer sur **Deploy**.
 
-## 📁 Structure
+## Structure du projet
 
+```text
+portfolio-main/
+├── index.html          # Portfolio complet (Présentation, Alternance & Stage, Parcours, Projets, Compétences, Activités, Contact)
+├── projet-robot.html   # Fiche détaillée du projet Robot Mobile S2 (avec liens vidéos)
+├── style.css           # Charte graphique bleu électrique / émeraude, responsive & animations
+├── script.js           # Réseau électrique animé (Canvas), compteurs, modales, tilt 3D, carrousel
+├── vercel.json         # Configuration Vercel (cleanUrls, cache des images, en-têtes sécurité)
+└── images/             # Photos personnelles et vidéo d'impression 3D
 ```
-portfolio-morelli/
-├── index.html        # SPA complète (toutes sections)
-├── style.css         # Dark mode, accents rouges
-├── script.js         # Canvas, modales, animations
-├── vercel.json       # Config déploiement
-└── images/
-    ├── hero_bg.png
-    ├── project_drone.png
-    ├── project_robot.png
-    └── project_soudure.png
-```
-
-## 📸 Remplacer les images
-
-Pour utiliser tes vraies photos depuis le PDF, remplace les fichiers dans `images/` :
-
-| Fichier          | Remplace par                                |
-|------------------|---------------------------------------------|
-| `project_robot.png`    | Photo du robot mobile (capteurs, roues)   |
-| `project_drone.png`    | Photo du drone RYZE Tello                 |
-| `project_soudure.png`  | Photo de la carte PCB ou armoire élec.    |
-
-Garde les mêmes noms de fichiers pour ne rien casser.
-
-## 🌐 Sections
-
-- **Accueil** — Hero avec canvas animé, stats, CTA
-- **Mon Parcours** — Formation + Expériences en timeline
-- **Mes Projets** — 4 cartes interactives avec modales détaillées
-- **Compétences** — Hard skills GEII + Soft skills + Centres d'intérêt
-- **Contact** — Coordonnées + CTA
-
-## ✏️ Modifier le contenu
-
-Tout le contenu est dans `index.html`. Recherche les sections avec les commentaires `<!-- ===== NOM ===== -->`.

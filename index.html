@@ -5,12 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Portfolio professionnel d'Enzo Morelli — Étudiant en BUT GEII, spécialité Électricité & Maîtrise de l'Énergie à l'IUT de Tarbes." />
-  <title>Enzo Morelli — Portfolio</title>
+    content="Portfolio professionnel d'Enzo Morelli — Étudiant en 3e année de BUT GEII (Électricité & Maîtrise de l'Énergie) à l'IUT de Tarbes et Alternant assistant études et projets chez RTE Toulouse." />
+  <title>Enzo Morelli — Portfolio BUT GEII &amp; Alternance RTE</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -20,90 +20,250 @@
   <!-- ===== NAV ===== -->
   <header id="navbar">
     <nav class="nav-container">
-      <a href="#accueil" class="nav-logo">
+      <a href="#accueil" class="nav-logo" aria-label="Accueil Enzo Morelli">
         <span class="logo-em">EM</span>
         <span class="logo-dot"></span>
       </a>
-      <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+      <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#accueil" class="nav-link active" data-section="accueil">Accueil</a></li>
-        <li><a href="#parcours" class="nav-link" data-section="parcours">Mon Parcours</a></li>
-        <li><a href="#projets" class="nav-link" data-section="projets">Mes Projets</a></li>
+        <li><a href="#accueil" class="nav-link active" data-section="accueil">Présentation</a></li>
+        <li><a href="#experiences-geii" class="nav-link" data-section="experiences-geii">Alternance &amp; Stage</a></li>
+        <li><a href="#parcours" class="nav-link" data-section="parcours">Parcours</a></li>
+        <li><a href="#projets" class="nav-link" data-section="projets">Projets</a></li>
         <li><a href="#competences" class="nav-link" data-section="competences">Compétences</a></li>
-        <li><a href="#activites" class="nav-link" data-section="activites">Centres d'activités</a></li>
+        <li><a href="#activites" class="nav-link" data-section="activites">Activités</a></li>
         <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- ===== HERO ===== -->
+  <!-- ===== HERO / PRÉSENTATION PERSONNELLE ===== -->
   <section id="accueil" class="hero">
     <div class="hero-bg-overlay"></div>
-    <canvas id="heroCanvas"></canvas>
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="hero-badge">BUT GEII · IUT de Tarbes</div>
+        <div class="hero-badges-row">
+          <div class="hero-badge">BUT GEII · IUT de Tarbes (3e année)</div>
+          <div class="hero-badge badge-live">
+            <span class="live-dot"></span>
+            Alternant chez RTE · Toulouse
+          </div>
+        </div>
+
         <h1 class="hero-title">
           Enzo <span class="accent">Morelli</span>
         </h1>
-        <p class="hero-subtitle">Étudiant en Génie Électrique &amp; Informatique Industrielle</p>
-        <p class="hero-desc">
-          Je m'appelle Enzo Morelli, j'ai 19 ans et je suis en seconde année de BUT GEII option Électricité et Maîtrise
-          de l'Énergie (EME) à l'Institut Universitaire Technologique de Tarbes.
-          Ayant suivi un bac technologique STI2D (Sciences et Technologies de l'Industrie et du Développement
-          Durable), je me suis naturellement orienté vers le BUT GEII (Génie Électrique et Informatique
-          Industrielle). Ce parcours représentait en quelque sorte la suite logique de mes études. J'ai également
-          choisi de poursuivre dans cette voie car c'est un domaine qui me passionne et qui offre de réelles
-          perspectives d'avenir. Tout ce qui a trait à l'énergie ou à l'électricité est essentiel pour notre futur.
+
+        <p class="hero-subtitle">
+          Génie Électrique &amp; Informatique Industrielle —
+          <span class="typed-wrap"><span id="typedRole" class="typed-text">Réseaux électriques &amp; Énergie</span><span class="typed-cursor" aria-hidden="true">|</span></span>
         </p>
+
+        <div class="hero-pitch-box">
+          <p class="hero-desc">
+            Je m'appelle <strong>Enzo Morelli</strong>, j'ai 20 ans et je suis étudiant en 3e année de <strong>BUT GEII</strong>
+            (parcours <em>Électricité et Maîtrise de l'Énergie</em>) à l'IUT de Tarbes, en alternance chez <strong>RTE</strong>
+            en tant qu'assistant études et projets sur les liaisons électriques souterraines.
+          </p>
+          <p class="hero-desc">
+            Après un baccalauréat technologique <strong>STI2D (spécialité SIN)</strong>, le BUT GEII s'est imposé comme la
+            suite logique de mon parcours. Passionné par les systèmes électriques et l'énergie, j'ai choisi cette voie pour
+            participer concrètement à des projets techniques d'avenir au cœur des réseaux électriques.
+          </p>
+          <div class="hero-goal-card">
+            <span class="goal-label">Projet professionnel</span>
+            <p>
+              À l'issue du BUT GEII (juin 2027), je souhaite évoluer dans les <strong>études et le pilotage de projets
+              d'infrastructures et de réseaux électriques</strong> — en tant que chargé d'études et projets ou en poursuivant
+              en école d'ingénieurs dans le domaine de l'énergie — afin de contribuer à la fiabilité et à la transition des réseaux.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-quick-meta">
+          <span class="meta-pill">📍 Montréjeau · Tarbes · Toulouse</span>
+          <span class="meta-pill">🚗 Permis B &amp; A1 · Véhicule personnel</span>
+          <span class="meta-pill">🇬🇧 Anglais B2 · 🇪🇸 Espagnol A2</span>
+        </div>
+
         <div class="hero-actions">
-          <a href="#projets" class="btn btn-primary">Voir mes projets</a>
-          <a href="https://cdn.gamma.app/8u8rpw9zr9etl2c/62108ce747ef4284b0df82ac28de9295/original/CV_2025-11-10_Enzo_MORELLI.pdf"
-            target="_blank" rel="noopener" class="btn btn-outline">
+          <a href="#experiences-geii" class="btn btn-primary">
+            Découvrir mon alternance
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
+              <path d="m9 18 6-6-6-6" />
             </svg>
-            Télécharger mon CV
+          </a>
+          <a href="#projets" class="btn btn-outline">Voir mes projets</a>
+          <a href="https://fr.linkedin.com/in/enzo-morelli-185282347" target="_blank" rel="noopener" class="btn btn-outline">
+            LinkedIn
           </a>
         </div>
+
         <div class="hero-scroll-hint">
-          <span>Scroll</span>
+          <span>Défiler</span>
           <div class="scroll-line"></div>
         </div>
       </div>
-      <div class="hero-portrait-wrap">
-        <img src="images/photo-enzo.jpg" alt="Portrait Enzo Morelli" class="hero-portrait" />
+
+      <div class="hero-portrait-column">
+        <div class="hero-portrait-wrap">
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <img src="images/photo-enzo.jpg" alt="Portrait professionnel d'Enzo Morelli" class="hero-portrait" />
+        </div>
+        <div class="portrait-caption-card">
+          <span class="pcc-title">Enzo Morelli</span>
+          <span class="pcc-sub">Alternant Études &amp; Projets · RTE</span>
+          <div class="pcc-links">
+            <a href="mailto:enzomirell31@gmail.com">enzomirell31@gmail.com</a>
+            <span>07 61 43 61 90</span>
+          </div>
+        </div>
       </div>
     </div>
+
     <div class="hero-stats">
       <div class="stat-item">
+        <span class="stat-number" data-suffix="e">3</span>
+        <span class="stat-label">Année BUT GEII (EME)</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-suffix=" mois">12</span>
+        <span class="stat-label">Alternance chez RTE</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-suffix=" sem.">10</span>
+        <span class="stat-label">Stage chez Enedis</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
         <span class="stat-number">4</span>
-        <span class="stat-label">Projets majeurs</span>
+        <span class="stat-label">Projets techniques</span>
       </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-number">10</span>
-        <span class="stat-label">Semaines de Stage</span>
+    </div>
+  </section>
+
+  <!-- ===== ALTERNANCE & STAGE GEII ===== -->
+  <section id="experiences-geii" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Immersion en Entreprise · GEII</span>
+        <h2 class="section-title">Alternance &amp; Stage</h2>
+        <p class="section-desc">
+          Mise en pratique directe de mes compétences en génie électrique sur les réseaux de transport et de distribution d'électricité.
+        </p>
       </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-number">2</span>
-        <span class="stat-label">Années BUT GEII</span>
+
+      <div class="geii-exp-grid">
+
+        <!-- ALTERNANCE RTE -->
+        <article class="geii-exp-card featured-exp">
+          <div class="exp-card-top">
+            <div>
+              <span class="exp-type-badge alt-badge">Alternance · 3e année (BUT 3)</span>
+              <h3 class="exp-role-title">Alternant assistant études et projets – Liaisons électriques souterraines</h3>
+              <p class="exp-company">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+                <strong>RTE — Réseau de transport d'électricité</strong> · Toulouse
+              </p>
+            </div>
+            <span class="exp-period">Sept. 2026 – Août 2027</span>
+          </div>
+
+          <div class="exp-context">
+            <h4>Missions confiées &amp; Tâches réalisées</h4>
+            <ul class="exp-list">
+              <li><strong>Pilotage de projets :</strong> Appui au pilotage de projets de liaisons électriques souterraines haute tension.</li>
+              <li><strong>Consultations &amp; Achats :</strong> Préparation des commandes et constitution des dossiers de consultation des prestataires de travaux.</li>
+              <li><strong>Marchés de travaux :</strong> Participation au lancement et au suivi administratif et technique des marchés de travaux.</li>
+              <li><strong>Suivi d'exécution :</strong> Suivi opérationnel des différentes phases de réalisation des projets sur le terrain et en bureau d'études.</li>
+            </ul>
+          </div>
+
+          <div class="exp-competences-box">
+            <h4>Compétences &amp; Connaissances développées</h4>
+            <div class="comp-triad">
+              <div class="triad-item">
+                <span class="triad-label">Savoirs</span>
+                <p>Fonctionnement des réseaux de transport d'électricité, spécificités des liaisons souterraines et cadre des marchés de travaux.</p>
+              </div>
+              <div class="triad-item">
+                <span class="triad-label">Savoir-faire</span>
+                <p>Préparer des dossiers de consultation et des commandes, suivre le planning et l'avancement des phases d'un projet d'infrastructure.</p>
+              </div>
+              <div class="triad-item">
+                <span class="triad-label">Savoir-être</span>
+                <p>Rigueur documentaire, sens des responsabilités, coordination et communication claire avec les prestataires.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STAGE ENEDIS -->
+        <article class="geii-exp-card">
+          <div class="exp-card-top">
+            <div>
+              <span class="exp-type-badge stage-badge">Stage de 2e année · 10 semaines</span>
+              <h3 class="exp-role-title">Stagiaire chargé d'études réseaux électriques</h3>
+              <p class="exp-company">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+                <strong>Enedis</strong> · Saint-Gaudens
+              </p>
+            </div>
+            <span class="exp-period">Avril 2026 – Juin 2026</span>
+          </div>
+
+          <div class="exp-context">
+            <h4>Missions confiées &amp; Tâches réalisées</h4>
+            <ul class="exp-list">
+              <li><strong>Études techniques &amp; Chiffrage :</strong> Réalisation d'études techniques et de chiffrages pour des projets de création et de renouvellement d'ouvrages de distribution électrique.</li>
+              <li><strong>Demandes de raccordement :</strong> Analyse des besoins et suivi technique des demandes de raccordement en lien avec les clients.</li>
+              <li><strong>Coordination de chantier :</strong> Participation à la coordination des intervenants internes/externes et au suivi des chantiers jusqu'à la mise en service.</li>
+              <li><strong>Réception &amp; Conformité :</strong> Réception des chantiers et vérification de leur conformité aux règles techniques en vigueur.</li>
+            </ul>
+          </div>
+
+          <div class="exp-competences-box">
+            <h4>Compétences &amp; Connaissances développées</h4>
+            <div class="comp-triad">
+              <div class="triad-item">
+                <span class="triad-label">Savoirs</span>
+                <p>Normes et règles techniques des réseaux de distribution HTA/BT, principes de dimensionnement et de chiffrage d'ouvrages.</p>
+              </div>
+              <div class="triad-item">
+                <span class="triad-label">Savoir-faire</span>
+                <p>Analyser un besoin de raccordement, chiffrer une solution technique, coordonner des travaux et contrôler la conformité terrain.</p>
+              </div>
+              <div class="triad-item">
+                <span class="triad-label">Savoir-être</span>
+                <p>Sens du relationnel client, autonomie, vigilance sécurité et respect strict des procédures et délais.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
 
   <!-- ===== PARCOURS ===== -->
-  <section id="parcours" class="section section-alt">
+  <section id="parcours" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Mon Parcours</span>
-        <h2 class="section-title">Formation &amp; Expériences</h2>
-        <p class="section-desc">Un parcours orienté technique, de la théorie à la pratique.</p>
+        <h2 class="section-title">Formation &amp; Expériences Professionnelles</h2>
+        <p class="section-desc">
+          Un parcours progressif reliant formation académique en génie électrique et expériences concrètes en entreprise.
+        </p>
       </div>
 
       <div class="parcours-grid">
@@ -114,14 +274,14 @@
               <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
               <path d="M6 12v5c3 3 9 3 12 0v-5" />
             </svg>
-            Formation
+            Diplômes &amp; Formations
           </h3>
           <div class="timeline">
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-body">
-                <span class="timeline-date">2024 – 2027</span>
-                <h4 class="timeline-title">BUT Génie Électrique et Informatique Industrielle</h4>
+                <span class="timeline-date">Sept. 2024 – Juin 2027 (En cours · 3e année)</span>
+                <h4 class="timeline-title">BUT Génie Électrique et Informatique Industrielle (GEII)</h4>
                 <p class="timeline-place">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
@@ -129,37 +289,43 @@
                   </svg>
                   IUT de Tarbes
                 </p>
-                <p class="timeline-desc">Option Électricité &amp; Maîtrise de l'Énergie (EME). Projets robotiques,
-                  automatisme, électrotechnique et informatique industrielle.</p>
+                <p class="timeline-desc">
+                  Parcours <strong>Électricité et Maîtrise de l'Énergie (EME)</strong>. Projets d'automatisme, robotique,
+                  électrotechnique, électronique et études de réseaux électriques.
+                </p>
                 <div class="timeline-tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">Énergie</span>
+                  <span class="tag">Énergie &amp; Réseaux</span>
                   <span class="tag">Automatisme</span>
                   <span class="tag">Électronique</span>
+                  <span class="tag">Python / C++ / Arduino</span>
                 </div>
               </div>
             </div>
+
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-body">
-                <span class="timeline-date">2022 – 2024</span>
-                <h4 class="timeline-title">Baccalauréat STI2D</h4>
+                <span class="timeline-date">Sept. 2023 – Juin 2024</span>
+                <h4 class="timeline-title">Baccalauréat Technologique STI2D</h4>
                 <p class="timeline-place">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
-                  Lycée Paul Mathou — Gourdan-Polignan
+                  Lycée Paul-Mathou — Gourdan-Polignan
                 </p>
-                <p class="timeline-desc">Sciences et Technologies de l'Industrie et du Développement Durable. Spécialité
-                  SIN (systèmes d'information et numérique).</p>
+                <p class="timeline-desc">
+                  Sciences et Technologies de l'Industrie et du Développement Durable, spécialité <strong>SIN</strong>
+                  (Systèmes d'Information et Numérique) : premières bases en énergie, prototypage et programmation.
+                </p>
               </div>
             </div>
+
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-body">
                 <span class="timeline-date">2020 – 2021</span>
-                <h4 class="timeline-title">Brevet des Collèges</h4>
+                <h4 class="timeline-title">Diplôme National du Brevet</h4>
                 <p class="timeline-place">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
@@ -172,40 +338,16 @@
           </div>
         </div>
 
-        <!-- EXPÉRIENCES -->
+        <!-- EXPÉRIENCES HORS GEII & COMPLÉMENTAIRES -->
         <div class="parcours-col">
           <h3 class="col-title">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="2" y="7" width="20" height="14" rx="2" />
               <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
             </svg>
-            Expériences Professionnelles
+            Expériences Professionnelles (Hors GEII)
           </h3>
           <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-dot accent"></div>
-              <div class="timeline-body">
-                <span class="timeline-date">Avril 2026 – Juin 2026</span>
-                <h4 class="timeline-title">Stagiaire Chargé d'Études Réseaux (10 semaines)</h4>
-                <p class="timeline-place">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                  ENEDIS Saint-Gaudens
-                </p>
-                <div class="timeline-desc">
-                  <p><strong>Études techniques &amp; Chiffrage :</strong> Analyse des besoins et conception de projets
-                    de création/renouvellement d’ouvrages de distribution électrique.</p>
-                  <p><strong>Gestion de projet :</strong> Coordination des intervenants internes/externes, programmation
-                    et suivi de chantier jusqu'à la mise en service.</p>
-                  <p><strong>Relationnel Client :</strong> Interface directe avec les nouveaux clients pour le suivi
-                    technique des raccordements.</p>
-                  <p><strong>Contrôle Qualité :</strong> Réception des chantiers et vérification de la conformité aux
-                    règles techniques en vigueur.</p>
-                </div>
-              </div>
-            </div>
             <div class="timeline-item">
               <div class="timeline-dot accent"></div>
               <div class="timeline-body">
@@ -216,15 +358,20 @@
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
-                  McDonald's Estancarbon
+                  McDonald's — Estancarbon
                 </p>
-                <ul class="timeline-desc" style="list-style-type: none; padding-left: 0; margin-top: 5px;">
-                  <li>— Préparation des produits en respectant les règles d'hygiène et de sécurité (cuisine)</li>
-                  <li>— Réapprovisionnement des stocks</li>
-                  <li>— Travail sous pression en heures de pointe</li>
-                </ul>
+                <div class="timeline-desc">
+                  <p><strong>Tâches réalisées :</strong> Préparation des produits en cuisine dans le respect strict des règles d'hygiène et de sécurité, réapprovisionnement des stocks, ouvertures/fermetures et gestion des pics d'affluence.</p>
+                  <p class="comp-inline"><strong>Compétences développées :</strong> Maîtrise des normes HACCP (savoir), rapidité d'exécution et gestion des stocks (savoir-faire), esprit d'équipe et résistance au stress en heures de pointe (savoir-être).</p>
+                </div>
+                <div class="timeline-tags">
+                  <span class="tag">Gestion du stress</span>
+                  <span class="tag">Hygiène &amp; Sécurité</span>
+                  <span class="tag">Travail d'équipe</span>
+                </div>
               </div>
             </div>
+
             <div class="timeline-item">
               <div class="timeline-dot accent"></div>
               <div class="timeline-body">
@@ -235,12 +382,29 @@
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
-                  Mairie Montréjeau
+                  Mairie de Montréjeau
                 </p>
-                <ul class="timeline-desc" style="list-style-type: none; padding-left: 0; margin-top: 5px;">
-                  <li>— Organisation d'un évènement (marché)</li>
-                  <li>— Entretien des rues, ramassage des déchets.</li>
-                </ul>
+                <div class="timeline-desc">
+                  <p><strong>Tâches réalisées :</strong> Participation à l'organisation logistique d'un événement local (marché), entretien des rues et espaces publics, ramassage des déchets.</p>
+                  <p class="comp-inline"><strong>Compétences développées :</strong> Logistique événementielle et sens du service public (savoir-faire), ponctualité, respect des consignes et fiabilité en autonomie (savoir-être).</p>
+                </div>
+                <div class="timeline-tags">
+                  <span class="tag">Logistique événementielle</span>
+                  <span class="tag">Autonomie</span>
+                  <span class="tag">Fiabilité</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body timeline-summary-card">
+                <span class="timeline-date">2026 – 2027 · GEII</span>
+                <h4 class="timeline-title">Stage Enedis &amp; Alternance RTE</h4>
+                <p class="timeline-desc">
+                  Découvrez le détail complet de mes missions, tâches réalisées et compétences développées dans la section dédiée ci-dessus.
+                </p>
+                <a href="#experiences-geii" class="inline-jump-link">Voir Alternance &amp; Stage &rarr;</a>
               </div>
             </div>
           </div>
@@ -250,12 +414,14 @@
   </section>
 
   <!-- ===== PROJETS ===== -->
-  <section id="projets" class="section">
+  <section id="projets" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Mes Projets</span>
+        <span class="section-tag">Formation &amp; Projets SAE</span>
         <h2 class="section-title">Réalisations Techniques</h2>
-        <p class="section-desc">Des projets concrets qui illustrent mes compétences en GEII.</p>
+        <p class="section-desc">
+          Chaque projet présente son contexte, mes réalisations concrètes, les résultats obtenus et les compétences développées.
+        </p>
       </div>
 
       <div class="projects-grid">
@@ -263,55 +429,29 @@
         <!-- ROBOT -->
         <article class="project-card" id="prj-robot">
           <figure class="project-img-wrap">
-            <img src="images/robot.png" alt="Robot mobile" class="project-img" loading="lazy" />
+            <img src="images/robot.png" alt="Robot mobile autonome conçu lors du projet SAE S2" class="project-img" loading="lazy" />
             <div class="project-img-overlay">
-              <span class="project-category">Robotique &amp; Automatisme</span>
+              <span class="project-category">Robotique &amp; Embarqué</span>
             </div>
-            <figcaption>« photo du robot de mon équipe -- prise par Enzo Morelli »</figcaption>
+            <figcaption>Photo du robot mobile de notre équipe — prise par Enzo Morelli (IUT de Tarbes)</figcaption>
           </figure>
           <div class="project-body">
             <div class="project-meta">
-              <span class="project-year">BUT S2</span>
-              <div class="project-status ok">Réussi</div>
+              <span class="project-year">BUT GEII · S2</span>
+              <div class="project-status ok">3 / 4 parcours validés</div>
             </div>
-            <h3 class="project-title">Robot Mobile</h3>
-            <p class="project-excerpt">Programmation d'un robot en équipe afin qu'il suive un parcours. Filoguidage,
-              lignoguidage et radioguidage.</p>
+            <h3 class="project-title">Robot Mobile Autonome</h3>
+            <p class="project-excerpt">
+              <strong>Objectif :</strong> Programmer un robot en équipe de 4 pour qu'il suive de façon autonome des parcours
+              par filoguidage, lignoguidage et radioguidage. <strong>Résultat :</strong> 3 parcours validés sur 4 (130h).
+            </p>
             <div class="project-tech">
-              <span class="tech-badge">Gestion de projet</span>
-              <span class="tech-badge">Programmation Informatique</span>
+              <span class="tech-badge">Python / MicroPython</span>
+              <span class="tech-badge">Capteurs &amp; Asservissement</span>
+              <span class="tech-badge">Travail d'équipe</span>
             </div>
             <button class="btn btn-details" data-modal="modal-robot">
-              Détails du projet
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="m9 18 6-6-6-6" />
-              </svg>
-            </button>
-          </div>
-        </article>
-
-        <!-- DRONE -->
-        <article class="project-card" id="prj-drone">
-          <figure class="project-img-wrap">
-            <img src="images/drone.jfif" alt="Drone programmé en Python" class="project-img" loading="lazy" />
-            <div class="project-img-overlay">
-              <span class="project-category">Programmation</span>
-            </div>
-            <figcaption>« photo libre de droits prise sur internet --- même modèle de drone que celui du projet »</figcaption>
-          </figure>
-          <div class="project-body">
-            <div class="project-meta">
-              <span class="project-year">BUT S1</span>
-              <div class="project-status partial">Terminé</div>
-            </div>
-            <h3 class="project-title">Projet Drone</h3>
-            <p class="project-excerpt">Programmation autonome d'un drone pour scanner une couleur, se stabiliser et tourner autour
-              tout en maintenant une distance précise.</p>
-            <div class="project-tech">
-              <span class="tech-badge">Python</span>
-            </div>
-            <button class="btn btn-details" data-modal="modal-drone">
-              Détails du projet
+              Détails, preuves &amp; compétences
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="m9 18 6-6-6-6" />
               </svg>
@@ -322,26 +462,29 @@
         <!-- DÉLESTAGE -->
         <article class="project-card" id="prj-delestage">
           <figure class="project-img-wrap">
-            <img src="images/automate.jpg" alt="Armoire électrique système de délestage" class="project-img" loading="lazy" />
+            <img src="images/automate.jpg" alt="Armoire électrique et gradateur du système de délestage" class="project-img" loading="lazy" />
             <div class="project-img-overlay">
-              <span class="project-category">Automatisme, supervision &amp; Gestion de projet</span>
+              <span class="project-category">Électrotechnique &amp; Énergie</span>
             </div>
-            <figcaption>« photo du gradateur -- projet tutoré -- prise par Enzo Morelli »</figcaption>
+            <figcaption>Banc d'essai et armoire du gradateur — projet tutoré — photo prise par Enzo Morelli</figcaption>
           </figure>
           <div class="project-body">
             <div class="project-meta">
               <span class="project-year">BUT GEII</span>
-              <div class="project-status ok">Réalisé</div>
+              <div class="project-status ok">Réalisé &amp; Validé</div>
             </div>
-            <h3 class="project-title">Système de Délestage et Gestion Énergétique</h3>
-            <p class="project-excerpt">Installer une gestion d'énergie dans un réseau électrique monophasé constitué
-              d'un gradateur de lumière et d'un chauffage.</p>
+            <h3 class="project-title">Système de Délestage Énergétique</h3>
+            <p class="project-excerpt">
+              <strong>Objectif :</strong> Réguler la consommation d'un réseau monophasé (chauffage + gradateur de lumière) sous
+              un seuil critique P<sub>max</sub>. <strong>Résultat :</strong> Délestage prioritaire fonctionnel.
+            </p>
             <div class="project-tech">
               <span class="tech-badge">Électrotechnique</span>
-              <span class="tech-badge">Gradateur</span>
+              <span class="tech-badge">Gradateur de puissance</span>
+              <span class="tech-badge">Maîtrise de l'énergie</span>
             </div>
             <button class="btn btn-details" data-modal="modal-delestage">
-              Détails du projet
+              Détails, preuves &amp; compétences
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="m9 18 6-6-6-6" />
               </svg>
@@ -352,26 +495,102 @@
         <!-- SOUDURE -->
         <article class="project-card" id="prj-soudure">
           <figure class="project-img-wrap">
-            <img src="images/carte-soudure.jpg" alt="Réalisation et test de cartes électroniques PCB" class="project-img" loading="lazy" />
+            <img src="images/carte-soudure.jpg" alt="Carte électronique soudée et testée en laboratoire" class="project-img" loading="lazy" />
             <div class="project-img-overlay">
-              <span class="project-category">Électronique &amp; PCB</span>
+              <span class="project-category">Électronique &amp; Mesures</span>
             </div>
-            <figcaption>« carte électronique soudée lors du projet soudure et tests -- prise par Enzo Morelli »</figcaption>
+            <figcaption>Carte électronique soudée et testée lors du projet — photo prise par Enzo Morelli</figcaption>
           </figure>
           <div class="project-body">
             <div class="project-meta">
               <span class="project-year">BUT GEII</span>
-              <div class="project-status ok">Réalisé</div>
+              <div class="project-status ok">Réalisé &amp; Validé</div>
             </div>
-            <h3 class="project-title">Soudure et Tests</h3>
-            <p class="project-excerpt">Souder des composants sur une carte électronique et tester ces composants (tester
-              la valeur des résistances, relever des tensions).</p>
+            <h3 class="project-title">Soudure et Tests de Carte Électronique</h3>
+            <p class="project-excerpt">
+              <strong>Objectif :</strong> Assembler et qualifier une carte électronique en binôme (soudure de composants, mesure
+              de résistances et relevés de tensions). <strong>Résultat :</strong> Carte 100 % conforme.
+            </p>
             <div class="project-tech">
-              <span class="tech-badge">Soudure</span>
-              <span class="tech-badge">Tests</span>
+              <span class="tech-badge">Soudure PCB</span>
+              <span class="tech-badge">Appareils de mesure</span>
+              <span class="tech-badge">Contrôle qualité</span>
             </div>
             <button class="btn btn-details" data-modal="modal-soudure">
-              Détails du projet
+              Détails, preuves &amp; compétences
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- DRONE (Schéma technique SVG personnel, sans photo d'Internet) -->
+        <article class="project-card" id="prj-drone">
+          <figure class="project-img-wrap svg-illustration-wrap">
+            <svg viewBox="0 0 400 225" class="project-svg" role="img" aria-label="Schéma fonctionnel du pilotage autonome du drone en Python">
+              <defs>
+                <linearGradient id="droneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0284c7" />
+                  <stop offset="100%" stop-color="#14b8a6" />
+                </linearGradient>
+              </defs>
+              <rect width="400" height="225" fill="#0f172a" />
+              <g stroke="#1e293b" stroke-width="1">
+                <line x1="0" y1="45" x2="400" y2="45" />
+                <line x1="0" y1="90" x2="400" y2="90" />
+                <line x1="0" y1="135" x2="400" y2="135" />
+                <line x1="0" y1="180" x2="400" y2="180" />
+                <line x1="80" y1="0" x2="80" y2="225" />
+                <line x1="160" y1="0" x2="160" y2="225" />
+                <line x1="240" y1="0" x2="240" y2="225" />
+                <line x1="320" y1="0" x2="320" y2="225" />
+              </g>
+              <!-- Target Plot -->
+              <polygon points="330,150 350,100 370,150" fill="#f97316" opacity="0.9" />
+              <ellipse cx="350" cy="152" rx="22" ry="5" fill="#ea580c" />
+              <text x="350" y="172" fill="#fdba74" font-size="10" font-family="Inter, sans-serif" text-anchor="middle">Cible (Plot)</text>
+              <!-- Orbit Arc -->
+              <path d="M 190 95 Q 270 50 330 92" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5,5" />
+              <!-- Drone vector icon -->
+              <g transform="translate(120, 95)">
+                <line x1="-26" y1="-16" x2="26" y2="16" stroke="#94a3b8" stroke-width="3" />
+                <line x1="-26" y1="16" x2="26" y2="-16" stroke="#94a3b8" stroke-width="3" />
+                <circle cx="-26" cy="-16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
+                <circle cx="26" cy="-16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
+                <circle cx="-26" cy="16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
+                <circle cx="26" cy="16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
+                <rect x="-12" y="-16" width="24" height="32" rx="6" fill="url(#droneGrad)" />
+                <circle cx="0" cy="-12" r="3" fill="#0f172a" />
+              </g>
+              <!-- Flowchart labels -->
+              <rect x="20" y="20" width="142" height="28" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+              <text x="91" y="38" fill="#e2e8f0" font-size="10" font-family="JetBrains Mono, monospace" text-anchor="middle">1. Caméra + Détection</text>
+              <rect x="20" y="176" width="188" height="28" rx="6" fill="#1e293b" stroke="#14b8a6" stroke-width="1" />
+              <text x="114" y="194" fill="#e2e8f0" font-size="10" font-family="JetBrains Mono, monospace" text-anchor="middle">2. Asservissement Distance</text>
+            </svg>
+            <div class="project-img-overlay">
+              <span class="project-category">Programmation Python</span>
+            </div>
+            <figcaption>Schéma fonctionnel du vol autonome et de la boucle de régulation (conçu pour ce portfolio)</figcaption>
+          </figure>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-year">BUT GEII · S1</span>
+              <div class="project-status partial">Analyse critique</div>
+            </div>
+            <h3 class="project-title">Drone Autonome RYZE Tello</h3>
+            <p class="project-excerpt">
+              <strong>Objectif :</strong> Programmer un drone en Python (équipe de 3) pour détecter un plot coloré par caméra,
+              maintenir une distance et orbiter autour. <strong>Résultat :</strong> Projet non finalisé (analyse des axes d'amélioration).
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Traitement d'image</span>
+              <span class="tech-badge">Analyse de doc</span>
+            </div>
+            <button class="btn btn-details" data-modal="modal-drone">
+              Détails, bilan &amp; compétences
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="m9 18 6-6-6-6" />
               </svg>
@@ -384,13 +603,14 @@
   </section>
 
   <!-- ===== COMPÉTENCES ===== -->
-  <section id="competences" class="section section-alt">
+  <section id="competences" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Compétences</span>
-        <h2 class="section-title">Savoir-Faire &amp; Savoir-Être</h2>
-        <p class="section-desc">Des compétences techniques solides, renforcées par des qualités humaines développées sur
-          le terrain.</p>
+        <h2 class="section-title">Savoir-Faire, Savoirs &amp; Savoir-Être</h2>
+        <p class="section-desc">
+          Des compétences techniques acquises en formation et en entreprise, appuyées par des qualités humaines prouvées sur le terrain.
+        </p>
       </div>
 
       <div class="skills-layout">
@@ -402,50 +622,71 @@
               <path d="M12 20h9" />
               <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
             </svg>
-            Compétences Techniques GEII
+            Savoir-Faire Techniques &amp; Études de Projets
           </h3>
           <div class="skills-cards">
             <div class="skill-card">
               <figure class="skill-img-wrap">
-                <img src="images/oscilloscope.jpg" alt="Électrotechnique" />
-                <figcaption>« Photo d'un oscilloscope prise lors d'un TP d'énergie -- prise par Enzo Morelli »</figcaption>
+                <img src="images/oscilloscope.jpg" alt="Oscilloscope utilisé lors d'un TP d'énergie à l'IUT" loading="lazy" />
+                <figcaption>Oscilloscope lors d'un TP d'énergie — photo prise par Enzo Morelli</figcaption>
               </figure>
-              <h4>Électrotechnique</h4>
+              <h4>Électrotechnique &amp; Réseaux</h4>
               <ul>
-                <li>Montage de circuits simples (résistance, condensateur)</li>
-                <li>Connaissances en électricité (appareils de mesure, formules, etc.)</li>
+                <li>Études techniques et chiffrage de projets de réseaux électriques (Enedis / RTE)</li>
+                <li>Analyse de demandes de raccordement, suivi et réception de chantiers</li>
+                <li>Montage de circuits et utilisation d'appareils de mesure (oscilloscope, multimètre)</li>
               </ul>
             </div>
+
             <div class="skill-card">
-              <figure class="skill-img-wrap">
-                <img src="images/python_code.jpg" alt="Informatique Industrielle" />
-                <figcaption>« photo d'un programme généré avec l'IA »</figcaption>
+              <figure class="skill-img-wrap code-preview-wrap">
+                <div class="code-preview-window" aria-label="Extrait de code réel C++ / Arduino issu de mes TP">
+                  <div class="code-window-bar">
+                    <span></span><span></span><span></span>
+                    <small>temporisation_led.ino</small>
+                  </div>
+                  <pre><code><span class="kw">if</span> (tp_cli == <span class="num">0</span>) { <span class="cm">// Clignotement</span>
+  tp_cli = <span class="num">500</span>;
+  fl_cli = !fl_cli;
+} <span class="kw">else</span> { tp_cli--; }
+<span class="kw">if</span> (tp_rap == <span class="num">0</span>) { <span class="cm">// Flag rapide</span>
+  tp_rap = <span class="num">100</span>;
+  fl_cli_rap = !fl_cli_rap;
+}</code></pre>
+                </div>
+                <figcaption>Extrait réel de code C/Arduino réalisé en travaux pratiques GEII</figcaption>
               </figure>
               <h4>Informatique Industrielle</h4>
               <ul>
-                <li>Notions en programmation (Python, Arduino)</li>
-                <li>Maîtrise des outils bureautiques (Excel, Word)</li>
+                <li>Algorithmique et programmation : C++, Python, MicroPython et Arduino</li>
+                <li>Préparation de dossiers de consultation et commandes (RTE)</li>
+                <li>Maîtrise de Microsoft Office (Excel, Word) pour le suivi de projet</li>
               </ul>
             </div>
+
             <div class="skill-card">
               <figure class="skill-img-wrap">
-                <img src="images/pompe.jpg" alt="Automatisme" />
-                <figcaption>« station de pompage -- automatisme / supervision -- prise par Enzo Morelli »</figcaption>
+                <img src="images/pompe.jpg" alt="Station de pompage en TP d'automatisme et supervision" loading="lazy" />
+                <figcaption>Station de pompage — automatisme / supervision — photo prise par Enzo Morelli</figcaption>
               </figure>
-              <h4>Automatisme</h4>
+              <h4>Automatisme &amp; Supervision</h4>
               <ul>
-                <li>Notions de base en langages de programmation (ST, FBD, Ladder)</li>
-                <li>Maîtrise des bases de Control Expert</li>
+                <li>Programmation d'automates en langages ST, FBD et Ladder</li>
+                <li>Prise en main de Schneider Control Expert et supervision de systèmes</li>
+                <li>Structuration d'étapes logiques et débogage de boucles de commande</li>
               </ul>
             </div>
+
             <div class="skill-card">
               <figure class="skill-img-wrap">
-                <img src="images/carte-soudure.jpg" alt="Électronique" />
-                <figcaption>« carte électronique soudée lors du projet soudure et tests -- prise par Enzo Morelli »</figcaption>
+                <img src="images/carte-soudure.jpg" alt="Carte électronique soudée et contrôlée" loading="lazy" />
+                <figcaption>Carte électronique soudée lors du projet soudure et tests — photo prise par Enzo Morelli</figcaption>
               </figure>
-              <h4>Électronique</h4>
+              <h4>Électronique &amp; Fabrication</h4>
               <ul>
-                <li>Capacité à souder des composants sur une carte (diodes, résistances, etc.)</li>
+                <li>Câblage et soudure de composants traversants (diodes, résistances, boutons)</li>
+                <li>Relevés de tensions et validation fonctionnelle de cartes PCB</li>
+                <li>Impression 3D FDM : tranchage (Slicing) et fabrication de pièces fonctionnelles</li>
               </ul>
             </div>
           </div>
@@ -460,55 +701,60 @@
               <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
               <path d="M16 3.13a4 4 0 0 1 0 7.75" />
             </svg>
-            Savoir-Être
+            Savoir-Être (illustrés par mes expériences)
           </h3>
           <div class="softskills-list">
             <div class="softskill-item">
               <div class="softskill-icon">🤝</div>
               <div>
                 <strong>Esprit d'équipe</strong>
-                <p>Grâce à mes projets en BUT GEII et mes expériences professionnelles, j'ai appris à collaborer
-                  efficacement, à écouter les autres et à construire des solutions en groupe.</p>
+                <p>Développé lors du <strong>projet Robot Mobile</strong> (équipe de 4 entre programmation et soudure) et chez <strong>McDonald's</strong> où la coordination en cuisine est constante.</p>
+                <span class="proof-tag">Preuve : SAE Robot S2 &amp; McDonald's</span>
               </div>
             </div>
+
             <div class="softskill-item">
               <div class="softskill-icon">🥋</div>
               <div>
                 <strong>Discipline et rigueur</strong>
-                <p>La pratique régulière des arts martiaux m'a inculqué une rigueur personnelle, notamment dans la
-                  gestion du temps, la régularité et l'effort constant, même en l'absence de motivation.</p>
+                <p>Forgées par <strong>3 ans d'arts martiaux</strong> (entraînement régulier même sans motivation) et appliquées dans la constitution de <strong>dossiers de consultation chez RTE</strong>.</p>
+                <span class="proof-tag">Preuve : Sports de combat &amp; RTE</span>
               </div>
             </div>
+
             <div class="softskill-item">
               <div class="softskill-icon">🧠</div>
               <div>
-                <strong>Capacité à gérer le stress</strong>
-                <p>Maintien du sang-froid et de l'efficacité en situation d'urgence. Capacité à convertir la pression en
-                  concentration, développée par la compétition sportive et le travail à rythme soutenu.</p>
+                <strong>Gestion du stress</strong>
+                <p>Acquise lors des <strong>compétitions de Kickboxing</strong> (Trophée des Champions) et des <strong>heures de pointe en restauration</strong> : garder son sang-froid pour rester efficace.</p>
+                <span class="proof-tag">Preuve : Compétitions &amp; McDonald's</span>
               </div>
             </div>
+
             <div class="softskill-item">
               <div class="softskill-icon">🔧</div>
               <div>
                 <strong>Autonomie</strong>
-                <p>Lors de mes projets, j'ai su travailler de manière autonome tout en respectant les consignes
-                  techniques et les échéances.</p>
+                <p>Démontrée sur le terrain lors de mon <strong>stage chez Enedis</strong> (analyse des demandes de raccordement) et dans ma pratique de l'<strong>impression 3D</strong> pour résoudre des besoins du quotidien.</p>
+                <span class="proof-tag">Preuve : Enedis &amp; Impression 3D</span>
               </div>
             </div>
+
             <div class="softskill-item">
               <div class="softskill-icon">🎯</div>
               <div>
-                <strong>Sens des responsabilités</strong>
-                <p>Que ce soit en entreprise ou lors de projets scolaires, j'ai toujours pris mes tâches au sérieux,
-                  avec implication et fiabilité.</p>
+                <strong>Sens des responsabilités &amp; Respect des délais</strong>
+                <p>Mis en œuvre lors de la <strong>réception de chantiers Enedis</strong> (vérification de conformité) et du <strong>suivi de marchés de travaux chez RTE</strong> dans le respect des plannings.</p>
+                <span class="proof-tag">Preuve : RTE &amp; Enedis</span>
               </div>
             </div>
+
             <div class="softskill-item">
               <div class="softskill-icon">🔍</div>
               <div>
-                <strong>Curiosité</strong>
-                <p>Je suis une personne curieuse. Lors des projets quand il me manque des informations ou que je dois faire des recherches, 
-                  qu'elles soient professionnelles ou personnelles, je n'hésite pas a faire des recherches sur internet.</p>
+                <strong>Curiosité technique</strong>
+                <p>Lors du <strong>projet Drone Python</strong> ou face à une difficulté matérielle, je n'hésite pas à analyser la documentation technique et à rechercher des solutions par moi-même.</p>
+                <span class="proof-tag">Preuve : Projet Drone &amp; Veille</span>
               </div>
             </div>
           </div>
@@ -519,13 +765,14 @@
   </section>
 
   <!-- ===== CENTRES D'ACTIVITÉS ===== -->
-  <section id="activites" class="section">
+  <section id="activites" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Centres d'activités</span>
-        <h2 class="section-title">Passions &amp; Loisirs</h2>
-        <p class="section-desc">J'ai de nombreux centres d'intérêt, mais le sport occupe une place particulière dans ma
-          vie.</p>
+        <span class="section-tag">Expériences &amp; Intérêts Personnels</span>
+        <h2 class="section-title">Passions, Loisirs &amp; Apports</h2>
+        <p class="section-desc">
+          Mes activités extra-professionnelles nourrissent ma rigueur, ma créativité technique et mon équilibre au quotidien.
+        </p>
       </div>
 
       <!-- ==== BLOC SPORT ==== -->
@@ -533,74 +780,78 @@
         <div class="activite-bloc-header">
           <span class="activite-icon">🥊</span>
           <div>
-            <h3 class="activite-title">Sports de Combat</h3>
-            <p class="activite-subtitle">Arts martiaux &amp; condition physique — 3 ans de pratique</p>
+            <h3 class="activite-title">Sports de Combat &amp; Préparation Physique</h3>
+            <p class="activite-subtitle">Muay thaï, Kickboxing, Lutte &amp; Jiu-Jitsu brésilien — 3 ans de pratique</p>
           </div>
         </div>
         <div class="sport-layout">
           <div class="sport-text">
             <p>
-              Depuis mon plus jeune âge, je pratique différentes disciplines sportives, et au fil du temps, une
-              véritable passion s'est développée. Cela fait maintenant près de trois ans que je pratique les arts
-              martiaux, en particulier le Kickboxing (boxe pieds-poings), mais aussi la lutte, le Jiu-Jitsu brésilien,
-              ainsi que la musculation et la course à pied.
+              Depuis près de trois ans, je pratique les sports de combat avec assiduité : <strong>Muay thaï</strong>,
+              <strong>Kickboxing</strong>, <strong>Lutte</strong> et <strong>Jiu-Jitsu brésilien</strong>, complétés par la
+              musculation et la course à pied.
             </p>
             <p>
-              Ces disciplines m'ont énormément apporté. Elles m'ont d'abord inculqué le sens d'une compétition saine, où
-              l'objectif n'est pas de surpasser les autres, mais de me dépasser moi-même et de toujours viser la
-              meilleure version de moi-même. Les compétitions m'ont permis d'apprendre à gérer la pression et le stress
-              — depuis que je pratique intensivement le sport, j'ai su transformer mon anxiété en énergie positive.
+              <strong>Compétences développées :</strong> Ces disciplines m'ont appris le dépassement de soi, la
+              <strong>gestion du stress en compétition</strong> (transformer la pression en concentration), ainsi qu'une
+              <strong>discipline quotidienne</strong> et le respect de l'adversaire comme des règles — des qualités
+              directement transposables en gestion de projet et sur les chantiers.
             </p>
             <div class="sport-disciplines">
               <div class="sport-card">
                 <div class="sport-card-icon">🥊</div>
                 <div class="sport-card-info">
-                  <strong>Kickboxing</strong>
-                  <span>3 ans de pratique — discipline principale</span>
+                  <strong>Muay thaï &amp; Kickboxing</strong>
+                  <span>3 ans de pratique — compétition et maîtrise de soi</span>
                 </div>
               </div>
               <div class="sport-card">
                 <div class="sport-card-icon">🤼</div>
                 <div class="sport-card-info">
                   <strong>Lutte</strong>
-                  <span>Sport de combat complet — travail au sol et debout</span>
+                  <span>Engagement physique, équilibre et stratégie</span>
                 </div>
               </div>
               <div class="sport-card">
                 <div class="sport-card-icon">🥋</div>
                 <div class="sport-card-info">
                   <strong>Jiu-Jitsu Brésilien</strong>
-                  <span>Discipline &amp; technique — soumission et contrôle</span>
+                  <span>Analyse tactique, patience et contrôle</span>
                 </div>
               </div>
               <div class="sport-card">
                 <div class="sport-card-icon">🏋️</div>
                 <div class="sport-card-info">
-                  <strong>Musculation &amp; Course à pied</strong>
-                  <span>Condition physique générale et endurance</span>
+                  <strong>Musculation &amp; Course</strong>
+                  <span>Régularité, endurance et hygiène de vie</span>
                 </div>
               </div>
             </div>
           </div>
-          <div class="sport-carousel">
-            <div class="carousel-track" id="boxingCarousel">
-              <figure class="carousel-slide slide-active">
-                <img src="images/boxe-salut.jpg" alt="Boxe Salut" loading="lazy" />
-                <figcaption>« Photos prises lors du Trophée des champions -- Lourdes »</figcaption>
-              </figure>
-              <figure class="carousel-slide slide-next">
-                <img src="images/BOXE-1.jpg" alt="Boxe 1" loading="lazy" />
-                <figcaption>« Photos prises lors du Trophée des champions -- Lourdes »</figcaption>
-              </figure>
-              <figure class="carousel-slide slide-prev">
-                <img src="images/boxe-3.jpg" alt="Boxe 3" loading="lazy" />
-                <figcaption>« Photos prises lors du Trophée des champions -- Lourdes »</figcaption>
-              </figure>
-            </div>
-            <button class="carousel-btn prev-btn" aria-label="Image précédente"
-              onclick="moveCarousel(-1)">&#10094;</button>
-            <button class="carousel-btn next-btn" aria-label="Image suivante"
-              onclick="moveCarousel(1)">&#10095;</button>
+
+          <div class="sport-carousel-wrap">
+            <div class="sport-carousel" aria-roledescription="carousel" aria-label="Photos de compétition sportive">
+              <div class="carousel-track" id="boxingCarousel">
+                <figure class="carousel-slide slide-active">
+                  <img src="images/boxe-salut.jpg" alt="Salut sportif avant le combat au Trophée des champions" loading="lazy" />
+                  <figcaption>Trophée des champions — Lourdes (photo personnelle)</figcaption>
+                </figure>
+                <figure class="carousel-slide slide-next">
+                  <img src="images/BOXE-1.jpg" alt="Enzo Morelli sur le ring lors du Trophée des champions" loading="lazy" />
+                  <figcaption>Sur le ring — Trophée des champions à Lourdes</figcaption>
+                </figure>
+                <figure class="carousel-slide slide-prev">
+                  <img src="images/boxe-3.jpg" alt="Phase d'action lors d'une compétition de boxe" loading="lazy" />
+                  <figcaption>Phase de combat — Trophée des champions à Lourdes</figcaption>
+                </figure>
+              </div>
+              <button class="carousel-btn prev-btn" type="button" aria-label="Photo précédente" onclick="moveCarousel(-1)">&#10094;</button>
+              <button class="carousel-btn next-btn" type="button" aria-label="Photo suivante" onclick="moveCarousel(1)">&#10095;</button>
+              <div class="carousel-dots" id="carouselDots" aria-label="Sélecteur de photo">
+                <button class="carousel-dot active" type="button" aria-label="Photo 1" onclick="goToSlide(0)"></button>
+                <button class="carousel-dot" type="button" aria-label="Photo 2" onclick="goToSlide(1)"></button>
+                <button class="carousel-dot" type="button" aria-label="Photo 3" onclick="goToSlide(2)"></button>
+              </div>
             </div>
           </div>
         </div>
@@ -611,57 +862,75 @@
         <div class="activite-bloc-header">
           <span class="activite-icon">✈️</span>
           <div>
-            <h3 class="activite-title">Voyages &amp; Découvertes</h3>
-            <p class="activite-subtitle">Explorer de nouveaux horizons et cultures</p>
+            <h3 class="activite-title">Voyages &amp; Sorties Culturelles</h3>
+            <p class="activite-subtitle">Découvertes à l'étranger, cinéma et ouverture d'esprit</p>
           </div>
         </div>
         <div class="voyage-layout">
           <div class="voyage-text">
             <p>
-              Voyager est pour moi une source d'ouverture et d'enrichissement personnel. Partir à la découverte de
-              nouveaux endroits, de nouvelles cultures et de nouvelles personnes est une expérience qui forge le
-              caractère et élargit les horizons.
+              Voyager (Italie, Malte…) et découvrir de nouveaux environnements culturels et cinématographiques constitue
+              pour moi une véritable source d'enrichissement personnel.
+            </p>
+            <p>
+              <strong>Compétences développées :</strong> Organisation logistique de déplacements, <strong>adaptabilité</strong>
+              face à l'imprévu, ouverture d'esprit et mise en pratique de l'<strong>anglais (niveau B2 professionnel)</strong>
+              en situation réelle.
             </p>
           </div>
           <div class="voyage-photos">
             <figure class="voyage-photo-wrap">
-              <img src="images/Trévii.jpg" alt="Voyage 1" class="voyage-photo" loading="lazy" />
-              <figcaption>« Fontaine de Trévi -- Rome -- Photo prise par Enzo Morelli »</figcaption>
+              <img src="images/Trévii.jpg" alt="Fontaine de Trévi à Rome" class="voyage-photo" loading="lazy" />
+              <figcaption>Fontaine de Trévi — Rome — photo prise par Enzo Morelli</figcaption>
             </figure>
-            <figure class="voyage-photo-wrap" style="transform: translateY(2rem);">
-              <img src="images/popeye.jpg" alt="Voyage 2" class="voyage-photo" loading="lazy" />
-              <figcaption>« Village de Popeye -- Malte -- photo prise par Enzo Morelli »</figcaption>
+            <figure class="voyage-photo-wrap voyage-offset">
+              <img src="images/popeye.jpg" alt="Village de Popeye à Malte" class="voyage-photo" loading="lazy" />
+              <figcaption>Village de Popeye — Malte — photo prise par Enzo Morelli</figcaption>
             </figure>
           </div>
         </div>
       </div>
 
-      <!-- ==== BLOCS MINI : MOTO + IMPRESSION 3D ==== -->
+      <!-- ==== BLOCS : IMPRESSION 3D + MOTO ==== -->
       <div class="activites-mini-grid">
-        <div class="activite-mini-card">
-          <figure class="voyage-photo-wrap" style="width: 80px; height: 80px; flex-shrink: 0; box-shadow: none; border-radius: 12px; transform: none; margin-top: 0;">
-            <img src="images/moto.jpg" alt="Moto" class="voyage-photo" style="border-radius: 12px;" />
-            <figcaption>« Ma moto -- photo prise par Enzo Morelli »</figcaption>
+        <div class="activite-feature-card">
+          <figure class="feature-media-wrap">
+            <video autoplay loop muted playsinline controls class="feature-media">
+              <source src="images/3d.mp4" type="video/mp4" />
+              Votre navigateur ne supporte pas la lecture de vidéos.
+            </video>
+            <figcaption>Impression 3D FDM en cours — vidéo personnelle d'Enzo Morelli</figcaption>
           </figure>
           <div class="activite-mini-body">
-            <h4 class="activite-mini-title">Moto</h4>
-            <p class="activite-mini-desc">Passionné de deux-roues, la moto représente pour moi liberté et adrénaline.
-              Une passion pour la mécanique et la route.</p>
+            <span class="mini-tag">Fabrication numérique</span>
+            <h4 class="activite-mini-title">Impression 3D (FDM)</h4>
+            <p class="activite-mini-desc">
+              Fabrication de pièces fonctionnelles et solutions d'optimisation du quotidien ; maîtrise du tranchage
+              (<em>Slicing</em>) et du pilotage d'une imprimante FDM.
+            </p>
+            <p class="mini-skills">
+              <strong>Compétences développées :</strong> Lien concret entre conception numérique et fabrication physique,
+              précision des réglages, résolution de problèmes mécaniques.
+            </p>
           </div>
         </div>
-        <div class="activite-mini-card">
-          <div class="voyage-photo-wrap" 
-     style="width: 80px; height: 80px; flex-shrink: 0; box-shadow: none; border-radius: 12px; transform: none; margin-top: 0; overflow: hidden;">
-  <video autoplay loop muted playsinline class="voyage-photo" 
-         style="border-radius: 12px; height: 100%; width: 100%; object-fit: cover;">
-    <source src="images/3d.mp4" type="video/mp4">
-    Votre navigateur ne supporte pas la lecture de vidéos.
-  </video>
-</div>
+
+        <div class="activite-feature-card">
+          <figure class="feature-media-wrap">
+            <img src="images/moto.jpg" alt="Moto Honda CBF 125 d'Enzo Morelli" class="feature-media" loading="lazy" />
+            <figcaption>Ma moto (Permis A1 &amp; B) — photo prise par Enzo Morelli</figcaption>
+          </figure>
           <div class="activite-mini-body">
-            <h4 class="activite-mini-title">Impression 3D</h4>
-            <p class="activite-mini-desc">L'impression 3D me permet de concrétiser des idées en objets réels. Un lien
-              direct entre la conception numérique et la fabrication physique.</p>
+            <span class="mini-tag">Mécanique &amp; Mobilité</span>
+            <h4 class="activite-mini-title">Moto</h4>
+            <p class="activite-mini-desc">
+              Passionné de deux-roues (titulaire du permis A1 et du permis B), la moto représente pour moi la liberté, la
+              technique mécanique et la rigueur sur la route.
+            </p>
+            <p class="mini-skills">
+              <strong>Compétences développées :</strong> Entretien mécanique de base, vigilance permanente, anticipation des
+              situations et maîtrise de soi.
+            </p>
           </div>
         </div>
       </div>
@@ -670,12 +939,13 @@
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section section-alt">
+  <section id="contact" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Contact</span>
         <h2 class="section-title">Me Contacter</h2>
-        <p class="section-desc">Disponible pour toute opportunité de stage, d'alternance ou de collaboration technique.
+        <p class="section-desc">
+          Disponible pour échanger autour de mon parcours en BUT GEII, de mon alternance chez RTE ou de mes projets futurs dans le secteur de l'énergie.
         </p>
       </div>
 
@@ -693,6 +963,7 @@
               <span class="contact-value">enzomirell31@gmail.com</span>
             </div>
           </a>
+
           <a href="mailto:enzo.morelli@iut-tarbes.fr" class="contact-card">
             <div class="contact-card-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -701,10 +972,11 @@
               </svg>
             </div>
             <div>
-              <span class="contact-type">Email IUT</span>
+              <span class="contact-type">Email universitaire (IUT)</span>
               <span class="contact-value">enzo.morelli@iut-tarbes.fr</span>
             </div>
           </a>
+
           <a href="tel:+33761436190" class="contact-card">
             <div class="contact-card-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -717,6 +989,7 @@
               <span class="contact-value">07 61 43 61 90</span>
             </div>
           </a>
+
           <a href="https://fr.linkedin.com/in/enzo-morelli-185282347" target="_blank" rel="noopener"
             class="contact-card">
             <div class="contact-card-icon linkedin-icon">
@@ -730,6 +1003,7 @@
               <span class="contact-value">enzo-morelli-185282347</span>
             </div>
           </a>
+
           <div class="contact-card no-link">
             <div class="contact-card-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -738,32 +1012,30 @@
               </svg>
             </div>
             <div>
-              <span class="contact-type">Localisation</span>
-              <span class="contact-value">Saint-Paul / Tarbes (65)</span>
+              <span class="contact-type">Mobilité &amp; Secteur</span>
+              <span class="contact-value">Montréjeau (31) · Tarbes (65) · Toulouse (31)</span>
             </div>
           </div>
         </div>
 
         <div class="contact-cta-block">
           <div class="contact-cta-card">
-            <h3>Prêt à collaborer ?</h3>
-            <p>Étudiant en 2ème année de BUT GEII, je recherche des opportunités de stage ou d'alternance pour appliquer
-              et enrichir mes compétences en génie électrique et informatique industrielle.</p>
+            <h3>Échangeons sur vos projets</h3>
+            <p>
+              Étudiant en 3e année de BUT GEII (parcours Électricité et Maîtrise de l'Énergie) et alternant assistant
+              études et projets chez RTE à Toulouse, je suis mobile avec véhicule personnel (permis B &amp; A1) sur
+              l'ensemble de la région Occitanie.
+            </p>
             <a href="mailto:enzomirell31@gmail.com" class="btn btn-primary contact-btn">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                 <polyline points="22,6 12,13 2,6" />
               </svg>
-              Envoyer un message
+              M'envoyer un message
             </a>
-            <a href="https://cdn.gamma.app/8u8rpw9zr9etl2c/62108ce747ef4284b0df82ac28de9295/original/CV_2025-11-10_Enzo_MORELLI.pdf"
-              target="_blank" rel="noopener" class="btn btn-outline contact-btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
-              </svg>
-              Télécharger mon CV
+            <a href="https://fr.linkedin.com/in/enzo-morelli-185282347" target="_blank" rel="noopener"
+              class="btn btn-outline contact-btn">
+              Voir mon profil LinkedIn
             </a>
           </div>
         </div>
@@ -776,15 +1048,16 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <span class="footer-logo">EM.</span>
-        <p>Enzo Morelli · Étudiant BUT GEII<br>IUT de Tarbes — 2024-2027</p>
+        <p>Enzo Morelli · BUT GEII (EME) · Alternant RTE<br>IUT de Tarbes — 2024-2027</p>
       </div>
       <div class="footer-center">
         <nav class="footer-nav">
-          <a href="#accueil">Accueil</a>
+          <a href="#accueil">Présentation</a>
+          <a href="#experiences-geii">Alternance &amp; Stage</a>
           <a href="#parcours">Parcours</a>
           <a href="#projets">Projets</a>
           <a href="#competences">Compétences</a>
-          <a href="#activites">Centres d'activités</a>
+          <a href="#activites">Activités</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -805,9 +1078,16 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 Enzo Morelli · Tous droits réservés</p>
+      <p>© 2026 Enzo Morelli · Portfolio BUT GEII</p>
     </div>
   </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="backToTop" class="back-to-top" aria-label="Retour en haut de page" title="Retour en haut">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="m18 15-6-6-6 6" />
+    </svg>
+  </button>
 
   <!-- ===== MODALS ===== -->
 
@@ -818,22 +1098,39 @@
       <div class="modal-header">
         <span class="modal-category">Robotique &amp; Automatisme · BUT S2</span>
         <h2 id="modal-robot-title">Robot Mobile Autonome</h2>
-        <div class="modal-status ok">Réussi</div>
+        <div class="modal-status ok">3 / 4 parcours réussis</div>
       </div>
       <div class="modal-body">
         <figure>
           <img src="images/robot.png" alt="Robot mobile" class="modal-img" loading="lazy" />
-          <figcaption>« photo du robot de mon équipe -- prise par Enzo Morelli »</figcaption>
+          <figcaption>Photo du robot de notre équipe — prise par Enzo Morelli</figcaption>
         </figure>
-        <p class="modal-intro">Pendant ce second semestre, comme projet final, j'ai dû programmer un robot afin qu'il
-          suive un parcours. Le projet était réalisé en équipe de quatre élèves. Le robot devait effectuer trois
-          parcours : suivre un fil magnétique, suivre une ligne et réaliser un parcours radioguidé. J'explique cela plus
-          en détail via le bouton ci-dessous. Ces différents parcours étaient divisés en plusieurs parties, et chaque
-          partie était elle-même décomposée en étapes. Ce projet m'a permis d'acquérir des compétences en programmation,
-          et de gestion du temps.</p>
+        <div class="modal-phases">
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">1</span>
+              <h4>Contexte &amp; Objectifs</h4>
+            </div>
+            <p>Projet final du 2e semestre (130 heures en équipe de 4 étudiants) : concevoir et programmer un robot mobile capable d'enchaîner trois modes de guidage : suivi de fil magnétique (filoguidage), suivi de ligne blanche au sol (lignoguidage) et retour autonome au centre via boussole (radioguidage).</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">2</span>
+              <h4>Ce que j'ai réalisé &amp; Résultats obtenus</h4>
+            </div>
+            <p>En binôme sur la partie programmation Python / MicroPython, j'ai développé les algorithmes de lecture des bobines, des capteurs infrarouges et de la boussole, ainsi que l'asservissement moteur. Les trois parcours individuels ont été validés avec preuves vidéo ; seule l'association complète des trois modes (1 étape sur 7) n'a pas pu être finalisée dans le temps imparti.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">3</span>
+              <h4>Compétences développées</h4>
+            </div>
+            <p><strong>Savoir-faire :</strong> Programmation embarquée MicroPython, régulation de trajectoire. <strong>Savoirs :</strong> Fonctionnement des capteurs inductifs, IR et magnétomètre. <strong>Savoir-être :</strong> Travail en équipe pluridisciplinaire, gestion du temps et analyse critique.</p>
+          </div>
+        </div>
         <div class="modal-actions">
           <a href="projet-robot.html" class="btn btn-savoir-plus">
-            En savoir plus
+            Voir la page complète &amp; vidéos
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="m9 18 6-6-6-6" />
             </svg>
@@ -850,50 +1147,73 @@
       <div class="modal-header">
         <span class="modal-category">Programmation &amp; Vision · BUT S1</span>
         <h2 id="modal-drone-title">Drone RYZE Tello — Python</h2>
-        <div class="modal-status partial">Non finalisé</div>
+        <div class="modal-status partial">Non finalisé · Retour d'expérience</div>
       </div>
       <div class="modal-body">
-        <figure>
-          <img src="images/drone.jfif" alt="Drone" class="modal-img" loading="lazy" />
-          <figcaption>« photo libre de droits prise sur internet --- même modèle de drone que pendant le projet »</figcaption>
-        </figure>
-        <p class="modal-intro">Durant le premier semestre, j'ai réalisé un projet de drone. Ce projet consistait à
-          programmer un drone en Python. J'étais en équipe de trois personnes pour ce projet.</p>
-        <p>Ce drone, équipé d'une caméra à l'avant, devait détecter une couleur spécifique (un plot dans notre cas),
-          puis avancer, reculer et tourner autour de cette couleur tout en maintenant une certaine distance et en se
-          positionnant de manière autonome.</p>
-        <p>Mon équipe n'a pas terminé ce projet, car il nous manquait des éléments et des notions en programmation. Le
-          temps nous a également fait défaut.</p>
-        <p>Ce projet m'a permis de développer mes compétences en travail collaboratif, notamment la répartition des
-          tâches et la communication technique au sein d'un groupe. J'ai également appris à effectuer des recherches sur
-          des notions spécifiques de programmation, dans cette situation sur la bibliothèque de ce drone pour comprendre
-          comment est ce qu'il fonctionne et comment organiser le programme.</p>
+        <div class="modal-phases">
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">1</span>
+              <h4>Contexte &amp; Objectifs</h4>
+            </div>
+            <p>Réalisé au 1er semestre en équipe de 3 personnes, ce projet consistait à programmer en Python un drone équipé d'une caméra frontale afin qu'il détecte un plot de couleur spécifique, ajuste sa distance automatiquement et réalise une rotation autour de la cible.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">2</span>
+              <h4>Ce que j'ai réalisé &amp; Résultats obtenus</h4>
+            </div>
+            <p>J'ai étudié la bibliothèque Python du drone pour comprendre ses protocoles de commande et structurer le programme. Par manque de temps et de prérequis en traitement d'image au S1, notre équipe n'a pas pu finaliser le vol autonome complet.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">3</span>
+              <h4>Compétences développées</h4>
+            </div>
+            <p><strong>Savoir-faire :</strong> Recherche documentaire sur une API/bibliothèque Python, structuration d'algorithme. <strong>Savoirs :</strong> Principes de détection couleur par caméra embarquée. <strong>Savoir-être :</strong> Répartition des tâches, communication technique et prise de recul sur un échec constructif.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- Modal Délestage -->
-  <div class="modal-overlay" id="modal-delestage" role="dialog" aria-modal="true"
-    aria-labelledby="modal-delestage-title">
+  <div class="modal-overlay" id="modal-delestage" role="dialog" aria-modal="true" aria-labelledby="modal-delestage-title">
     <div class="modal">
       <button class="modal-close" aria-label="Fermer">&times;</button>
       <div class="modal-header">
         <span class="modal-category">Électrotechnique &amp; Énergie · BUT GEII</span>
         <h2 id="modal-delestage-title">Système de Délestage Énergétique</h2>
-        <div class="modal-status ok">Réalisé</div>
+        <div class="modal-status ok">Réalisé &amp; Validé</div>
       </div>
       <div class="modal-body">
         <figure>
           <img src="images/automate.jpg" alt="Armoire électrique délestage" class="modal-img" loading="lazy" />
-          <figcaption>« photo du gradateur -- projet tutoré -- prise par Enzo Morelli »</figcaption>
+          <figcaption>Photo du gradateur et de l'armoire — projet tutoré — prise par Enzo Morelli</figcaption>
         </figure>
-        <p class="modal-intro">Le projet consiste à installer une gestion d'énergie dans un réseau électrique monophasé
-          constitué d'un gradateur de lumière et d'un chauffage.</p>
-        <p>L'objectif était de réguler automatiquement la consommation électrique globale en pilotant un gradateur de
-          puissance pour ne jamais dépasser un seuil critique P_max défini par l'utilisateur en implémentant un
-          délesteur de puissance.</p>
-        <p>Le système était composé d'un gradateur de lumière ainsi que d'un chauffage. Si P_max est atteint la
-          puissance du gradateur doit être réduite pour laisser la priorité au chauffage.</p>
+        <div class="modal-phases">
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">1</span>
+              <h4>Contexte &amp; Objectifs</h4>
+            </div>
+            <p>Installer une gestion intelligente de l'énergie dans un réseau électrique monophasé alimentant un chauffage et un gradateur d'éclairage, afin d'éviter tout dépassement d'un seuil de puissance critique P<sub>max</sub> fixé par l'utilisateur.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">2</span>
+              <h4>Ce que j'ai réalisé &amp; Résultats obtenus</h4>
+            </div>
+            <p>Mise en place et tests d'un délesteur pilotant le gradateur de puissance : dès que la consommation totale atteint P<sub>max</sub>, la puissance envoyée à l'éclairage est automatiquement réduite pour préserver la priorité au chauffage sans disjonction.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">3</span>
+              <h4>Compétences développées</h4>
+            </div>
+            <p><strong>Savoir-faire :</strong> Câblage, réglage et test d'un gradateur de puissance en monophasé. <strong>Savoirs :</strong> Gestion énergétique, délestage de charges prioritaires/non prioritaires. <strong>Savoir-être :</strong> Respect des consignes de sécurité électrique et méthode expérimentale.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -904,22 +1224,37 @@
       <button class="modal-close" aria-label="Fermer">&times;</button>
       <div class="modal-header">
         <span class="modal-category">Électronique &amp; PCB · BUT GEII</span>
-        <h2 id="modal-soudure-title">Réalisation de Cartes Électroniques</h2>
-        <div class="modal-status ok">Réalisé</div>
+        <h2 id="modal-soudure-title">Réalisation &amp; Tests de Cartes Électroniques</h2>
+        <div class="modal-status ok">Réalisé &amp; Validé</div>
       </div>
       <div class="modal-body">
         <figure>
-          <img src="images/carte-soudure.jpg" alt="Soudure" class="modal-img" loading="lazy" />
-          <figcaption>« carte électronique soudée lors du projet soudure et tests -- prise par Enzo Morelli »</figcaption>
+          <img src="images/carte-soudure.jpg" alt="Soudure carte électronique" class="modal-img" loading="lazy" />
+          <figcaption>Carte électronique soudée lors du projet — photo prise par Enzo Morelli</figcaption>
         </figure>
-        <p class="modal-intro">J'ai également réalisé un projet de soudure et de tests. Je devais souder les composants
-          sur une carte électronique, puis en vérifier le fonctionnement.</p>
-        <p>Par exemple, j'ai soudé des boutons et des diodes, et une fois le circuit alimenté, j'ai dû relever des
-          mesures comme la tension, puis vérifier le bon fonctionnement de chaque composant.</p>
-        <p>Pour ce projet, nous étions en équipe de deux personnes. Mon équipe a réussi à terminer ce projet sans trop
-          de difficulté.</p>
-        <p>Cette expérience m'a permis d'acquérir le souci du détail et une méthode de contrôle systématique pour
-          garantir la fiabilité d'un système.</p>
+        <div class="modal-phases">
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">1</span>
+              <h4>Contexte &amp; Objectifs</h4>
+            </div>
+            <p>En binôme, assembler manuellement des composants électroniques sur circuit imprimé (PCB), puis valider la conformité électrique de chaque étage de la carte.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">2</span>
+              <h4>Ce que j'ai réalisé &amp; Résultats obtenus</h4>
+            </div>
+            <p>J'ai soudé les boutons-poussoirs, diodes et résistances sur la carte, puis réalisé une campagne de mesures sous tension (vérification des valeurs ohmiques et relevés de tensions aux bornes des composants). La carte a été validée du premier coup sans défaut.</p>
+          </div>
+          <div class="modal-phase">
+            <div class="phase-header">
+              <span class="phase-num">3</span>
+              <h4>Compétences développées</h4>
+            </div>
+            <p><strong>Savoir-faire :</strong> Brasage de composants, utilisation rigoureuse du multimètre. <strong>Savoirs :</strong> Lecture de schéma électronique, polarité et valeurs nominales des composants. <strong>Savoir-être :</strong> Minutie, souci du détail et contrôle qualité systématique.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
