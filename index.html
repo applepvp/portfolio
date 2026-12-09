@@ -204,6 +204,20 @@
               </div>
             </div>
           </div>
+
+          <div class="exp-media-grid">
+            <figure class="exp-media-card">
+              <img src="images/postesource.jpg" alt="Poste source RTE à Mont-de-Marsan" loading="lazy" />
+              <figcaption>Poste source RTE à Mont-de-Marsan</figcaption>
+            </figure>
+            <figure class="exp-media-card">
+              <video controls muted playsinline preload="metadata" class="exp-video">
+                <source src="images/trancheuse.mp4" type="video/mp4" />
+                Votre navigateur ne supporte pas la lecture de vidéos.
+              </video>
+              <figcaption>Vidéo d'une trancheuse qui fait une tranchée, pose un câble, recouvre avec un peu de terre et un grillage avertisseur</figcaption>
+            </figure>
+          </div>
         </article>
 
         <!-- STAGE ENEDIS -->
@@ -248,6 +262,17 @@
                 <p>Sens du relationnel client, autonomie, vigilance sécurité et respect strict des procédures et délais.</p>
               </div>
             </div>
+          </div>
+
+          <div class="exp-media-grid">
+            <figure class="exp-media-card">
+              <img src="images/poste.jpg" alt="Livraison d'un poste PAC (Poste à Couloir de manœuvre)" class="media-poste" loading="lazy" />
+              <figcaption>Livraison d'un poste PAC (Poste à Couloir de manœuvre)</figcaption>
+            </figure>
+            <figure class="exp-media-card">
+              <img src="images/travail.jpg" alt="Mon bureau pendant mon stage" loading="lazy" />
+              <figcaption>Mon bureau pendant mon stage</figcaption>
+            </figure>
           </div>
         </article>
 
@@ -525,54 +550,14 @@
           </div>
         </article>
 
-        <!-- DRONE (Schéma technique SVG personnel, sans photo d'Internet) -->
+        <!-- DRONE -->
         <article class="project-card" id="prj-drone">
-          <figure class="project-img-wrap svg-illustration-wrap">
-            <svg viewBox="0 0 400 225" class="project-svg" role="img" aria-label="Schéma fonctionnel du pilotage autonome du drone en Python">
-              <defs>
-                <linearGradient id="droneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#0284c7" />
-                  <stop offset="100%" stop-color="#14b8a6" />
-                </linearGradient>
-              </defs>
-              <rect width="400" height="225" fill="#0f172a" />
-              <g stroke="#1e293b" stroke-width="1">
-                <line x1="0" y1="45" x2="400" y2="45" />
-                <line x1="0" y1="90" x2="400" y2="90" />
-                <line x1="0" y1="135" x2="400" y2="135" />
-                <line x1="0" y1="180" x2="400" y2="180" />
-                <line x1="80" y1="0" x2="80" y2="225" />
-                <line x1="160" y1="0" x2="160" y2="225" />
-                <line x1="240" y1="0" x2="240" y2="225" />
-                <line x1="320" y1="0" x2="320" y2="225" />
-              </g>
-              <!-- Target Plot -->
-              <polygon points="330,150 350,100 370,150" fill="#f97316" opacity="0.9" />
-              <ellipse cx="350" cy="152" rx="22" ry="5" fill="#ea580c" />
-              <text x="350" y="172" fill="#fdba74" font-size="10" font-family="Inter, sans-serif" text-anchor="middle">Cible (Plot)</text>
-              <!-- Orbit Arc -->
-              <path d="M 190 95 Q 270 50 330 92" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5,5" />
-              <!-- Drone vector icon -->
-              <g transform="translate(120, 95)">
-                <line x1="-26" y1="-16" x2="26" y2="16" stroke="#94a3b8" stroke-width="3" />
-                <line x1="-26" y1="16" x2="26" y2="-16" stroke="#94a3b8" stroke-width="3" />
-                <circle cx="-26" cy="-16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
-                <circle cx="26" cy="-16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
-                <circle cx="-26" cy="16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
-                <circle cx="26" cy="16" r="11" fill="none" stroke="#38bdf8" stroke-width="2" />
-                <rect x="-12" y="-16" width="24" height="32" rx="6" fill="url(#droneGrad)" />
-                <circle cx="0" cy="-12" r="3" fill="#0f172a" />
-              </g>
-              <!-- Flowchart labels -->
-              <rect x="20" y="20" width="142" height="28" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
-              <text x="91" y="38" fill="#e2e8f0" font-size="10" font-family="JetBrains Mono, monospace" text-anchor="middle">1. Caméra + Détection</text>
-              <rect x="20" y="176" width="188" height="28" rx="6" fill="#1e293b" stroke="#14b8a6" stroke-width="1" />
-              <text x="114" y="194" fill="#e2e8f0" font-size="10" font-family="JetBrains Mono, monospace" text-anchor="middle">2. Asservissement Distance</text>
-            </svg>
+          <figure class="project-img-wrap">
+            <img src="images/drone.jpg" alt="Drone RYZE Tello programmé en Python" class="project-img project-img-contain" loading="lazy" />
             <div class="project-img-overlay">
               <span class="project-category">Programmation Python</span>
             </div>
-            <figcaption>Schéma fonctionnel du vol autonome et de la boucle de régulation (conçu pour ce portfolio)</figcaption>
+            <figcaption>Drone RYZE Tello — modèle utilisé lors du projet Python S1</figcaption>
           </figure>
           <div class="project-body">
             <div class="project-meta">
@@ -841,8 +826,8 @@
                   <figcaption>Sur le ring — Trophée des champions à Lourdes</figcaption>
                 </figure>
                 <figure class="carousel-slide slide-prev">
-                  <img src="images/boxe-3.jpg" alt="Phase d'action lors d'une compétition de boxe" loading="lazy" />
-                  <figcaption>Phase de combat — Trophée des champions à Lourdes</figcaption>
+                  <img src="images/boxe-3.jpg" alt="Enzo Morelli en bord de ring avant un combat" class="boxe-3-crop" loading="lazy" />
+                  <figcaption>En bord de ring — Trophée des champions à Lourdes</figcaption>
                 </figure>
               </div>
               <button class="carousel-btn prev-btn" type="button" aria-label="Photo précédente" onclick="moveCarousel(-1)">&#10094;</button>
@@ -894,8 +879,8 @@
       <!-- ==== BLOCS : IMPRESSION 3D + MOTO ==== -->
       <div class="activites-mini-grid">
         <div class="activite-feature-card">
-          <figure class="feature-media-wrap">
-            <video autoplay loop muted playsinline controls class="feature-media">
+          <figure class="feature-media-wrap feature-video-wrap">
+            <video autoplay loop muted playsinline controls class="feature-media media-3d">
               <source src="images/3d.mp4" type="video/mp4" />
               Votre navigateur ne supporte pas la lecture de vidéos.
             </video>
@@ -917,7 +902,7 @@
 
         <div class="activite-feature-card">
           <figure class="feature-media-wrap">
-            <img src="images/moto.jpg" alt="Moto Honda CBF 125 d'Enzo Morelli" class="feature-media" loading="lazy" />
+            <img src="images/moto.jpg" alt="Moto Honda CBF 125 d'Enzo Morelli" class="feature-media media-moto" loading="lazy" />
             <figcaption>Ma moto (Permis A1 &amp; B) — photo prise par Enzo Morelli</figcaption>
           </figure>
           <div class="activite-mini-body">
@@ -1150,6 +1135,10 @@
         <div class="modal-status partial">Non finalisé · Retour d'expérience</div>
       </div>
       <div class="modal-body">
+        <figure>
+          <img src="images/drone.jpg" alt="Drone RYZE Tello" class="modal-img project-img-contain" loading="lazy" />
+          <figcaption>Drone RYZE Tello — modèle utilisé pendant le projet S1</figcaption>
+        </figure>
         <div class="modal-phases">
           <div class="modal-phase">
             <div class="phase-header">
