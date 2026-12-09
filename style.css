@@ -1162,12 +1162,17 @@ button {
 }
 
 /* Sport Layout */
-.sport-layout,
-.voyage-layout {
+.sport-layout {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 3rem;
   align-items: center;
+}
+
+.voyage-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
 .sport-text p,
@@ -1341,7 +1346,7 @@ button {
 /* Voyage Photos */
 .voyage-photos {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
@@ -1349,7 +1354,24 @@ button {
   border-radius: var(--radius-md);
   overflow: hidden;
   box-shadow: var(--shadow-md);
-  height: 250px;
+  height: 280px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.voyage-photo-wrap .voyage-photo {
+  min-height: 0;
+  flex: 1;
+}
+
+.voyage-photo-wrap figcaption {
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .hero-portrait {
