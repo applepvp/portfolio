@@ -290,6 +290,11 @@ button {
   box-shadow: var(--shadow-blue);
 }
 
+.btn-sm {
+  padding: 0.6rem 1.15rem;
+  font-size: 0.84rem;
+}
+
 .btn-details {
   background: rgba(2, 132, 199, 0.06);
   color: var(--blue-text);
@@ -1662,6 +1667,10 @@ button {
   margin-top: 1.5rem;
 }
 
+.sport-disciplines-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
 .sport-card {
   display: flex;
   align-items: center;
@@ -2424,14 +2433,273 @@ button {
 }
 
 /* ========================================
+   SUBPAGE (ALTERNANCE & STAGE) + MÉDIATHÈQUE + LIGHTBOX
+   ======================================== */
+.subpage-main {
+  padding: calc(var(--nav-h) + 2.5rem) 0 5rem;
+  min-height: 85vh;
+}
+
+.back-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 0.48rem 1rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.back-pill:hover {
+  color: var(--blue-text);
+  border-color: var(--border-hover);
+  transform: translateX(-3px);
+}
+
+.subpage-header {
+  margin-bottom: 2.25rem;
+}
+
+.subpage-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.subpage-tab {
+  padding: 0.55rem 1.15rem;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.subpage-tab:hover {
+  border-color: var(--border-hover);
+  color: var(--blue-text);
+}
+
+.subpage-tab.active {
+  background: var(--accent-grad);
+  color: var(--white);
+  border-color: transparent;
+  box-shadow: var(--shadow-blue);
+}
+
+.geii-exp-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.geii-exp-stack .geii-exp-card.is-hidden {
+  display: none;
+}
+
+.exp-two-cols {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.exp-two-cols h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+/* Médiathèque Tabs & Panel */
+.mediatheque-block {
+  margin-top: 1.4rem;
+  padding-top: 1.15rem;
+  border-top: 1px dashed rgba(2, 132, 199, 0.22);
+}
+
+.mediatheque-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.mediatheque-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.58rem 1.1rem;
+  border-radius: 100px;
+  border: 1.5px solid rgba(2, 132, 199, 0.28);
+  background: var(--bg-2);
+  color: var(--blue-text);
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.mediatheque-tab-btn:hover,
+.mediatheque-tab-btn[aria-expanded="true"] {
+  background: var(--accent-grad);
+  color: var(--white);
+  border-color: transparent;
+  box-shadow: var(--shadow-blue);
+}
+
+.m-tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 0.4rem;
+  border-radius: 100px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: rgba(2, 132, 199, 0.14);
+  color: var(--blue-text);
+}
+
+.mediatheque-tab-btn:hover .m-tab-count,
+.mediatheque-tab-btn[aria-expanded="true"] .m-tab-count {
+  background: rgba(255, 255, 255, 0.24);
+  color: var(--white);
+}
+
+.m-tab-chevron {
+  transition: transform 0.3s ease;
+}
+
+.mediatheque-tab-btn[aria-expanded="true"] .m-tab-chevron {
+  transform: rotate(180deg);
+}
+
+.mediatheque-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.mediatheque-panel {
+  margin-top: 1.25rem;
+}
+
+.mediatheque-panel.open {
+  animation: fadePanelIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fadePanelIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lightbox-trigger {
+  cursor: zoom-in;
+}
+
+/* Lightbox Overlay */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+}
+
+.lightbox-overlay.active {
+  display: flex;
+  animation: fadeIn 0.2s ease;
+}
+
+.lightbox-figure {
+  max-width: 960px;
+  max-height: 90vh;
+  background: #0f172a;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.lightbox-figure figcaption {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(15, 23, 42, 0.8);
+  color: #ffffff;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.lightbox-close:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+/* ========================================
    RESPONSIVE
    ======================================== */
 @media (max-width: 1024px) {
   .geii-exp-grid,
+  .exp-two-cols,
   .sport-layout,
   .voyage-layout,
   .softskills-list {
     grid-template-columns: 1fr;
+  }
+
+  .sport-disciplines-4 {
+    grid-template-columns: 1fr 1fr;
   }
 
   .softskills-list {

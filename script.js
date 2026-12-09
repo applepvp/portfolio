@@ -45,12 +45,14 @@ links.forEach(link => {
 
 function updateActiveLink() {
   const sections = document.querySelectorAll('section[id]');
+  if (sections.length === 0) return;
   const scrollY = window.scrollY + 130;
   let current = 'accueil';
   sections.forEach(sec => {
     if (scrollY >= sec.offsetTop) current = sec.id;
   });
   links.forEach(link => {
+    if (!link.dataset.section) return;
     link.classList.toggle('active', link.dataset.section === current);
   });
 }
@@ -401,6 +403,79 @@ function goToSlide(index) {
     carousel.addEventListener('mouseleave', startAuto);
     startAuto();
   }
+})();
+
+// ── Médiathèque Tabs & Lightbox & Filtres ─────
+(function initMediatheques() {
+  document.querySelectorAll('[data-mediatheque]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panelId = btn.dataset.mediatheque;
+      const panel = document.getElementById(panelId);
+      if (!panel) return;
+
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isOpen));
+
+      if (isOpen) {
+        panel.classList.remove('open');
+        panel.hidden = true;
+        panel.querySelectorAll('video').forEach(v => v.pause());
+      } else {
+        panel.hidden = false;
+        panel.classList.add('open');
+        if (panelId === 'media-sport') renderCarousel();
+      }
+    });
+  });
+
+  // Subpage experience filter tabs
+  const filterTabs = document.querySelectorAll('[data-exp-filter]');
+  const expCards = document.querySelectorAll('.geii-exp-stack .geii-exp-card');
+  if (filterTabs.length > 0 && expCards.length > 0) {
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const filter = tab.dataset.expFilter;
+        filterTabs.forEach(t => t.classList.toggle('active', t === tab));
+        expCards.forEach(card => {
+          const match = filter === 'all' || card.dataset.expType === filter;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+  }
+
+  // Lightbox for photos
+  const lbOverlay = document.getElementById('lightboxOverlay');
+  const lbImg = document.getElementById('lightboxImg');
+  const lbCap = document.getElementById('lightboxCaption');
+  const lbClose = lbOverlay?.querySelector('.lightbox-close');
+
+  function closeLightbox() {
+    if (!lbOverlay) return;
+    lbOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.lightbox-trigger').forEach(img => {
+    img.addEventListener('click', () => {
+      if (!lbOverlay || !lbImg || !lbCap) return;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt || '';
+      const capEl = img.closest('figure')?.querySelector('figcaption');
+      lbCap.textContent = capEl ? capEl.textContent : (img.alt || '');
+      lbOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      lbClose?.focus();
+    });
+  });
+
+  lbClose?.addEventListener('click', closeLightbox);
+  lbOverlay?.addEventListener('click', e => {
+    if (e.target === lbOverlay) closeLightbox();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && lbOverlay?.classList.contains('active')) closeLightbox();
+  });
 })();
 
 // ── Init ──────────────────────────────────────

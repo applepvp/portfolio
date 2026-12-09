@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Alternance chez RTE (Toulouse) et Stage chez Enedis (Saint-Gaudens) — Enzo Morelli, BUT GEII IUT de Tarbes." />
+  <title>Alternance &amp; Stage — Enzo Morelli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="index.html#accueil" class="nav-logo" aria-label="Accueil Enzo Morelli">
+        <span class="logo-em">EM</span>
+        <span class="logo-dot"></span>
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#accueil" class="nav-link">Présentation</a></li>
+        <li><a href="alternance-stage.html" class="nav-link active">Alternance &amp; Stage</a></li>
+        <li><a href="index.html#parcours" class="nav-link">Parcours</a></li>
+        <li><a href="index.html#projets" class="nav-link">Projets</a></li>
+        <li><a href="index.html#competences" class="nav-link">Compétences</a></li>
+        <li><a href="index.html#activites" class="nav-link">Activités</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-bg-overlay"></div>
+
+  <main class="subpage-main">
+    <div class="container">
+      <a href="index.html#parcours" class="back-pill">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m15 18-6-6 6-6" />
+        </svg>
+        Retour au parcours
+      </a>
+
+      <div class="section-header subpage-header">
+        <span class="section-tag">Immersion en Entreprise · BUT GEII</span>
+        <h1 class="section-title">Alternance &amp; <span class="accent">Stage</span></h1>
+        <p class="section-desc">
+          Mes expériences sur les réseaux de transport (RTE) et de distribution d'électricité (Enedis) : missions,
+          compétences développées et médiathèque de terrain.
+        </p>
+
+        <div class="subpage-tabs" role="tablist" aria-label="Filtrer par expérience">
+          <button type="button" class="subpage-tab active" data-exp-filter="all">Tout afficher</button>
+          <button type="button" class="subpage-tab" data-exp-filter="alternance">Alternance · RTE</button>
+          <button type="button" class="subpage-tab" data-exp-filter="stage">Stage · Enedis</button>
+        </div>
+      </div>
+
+      <div class="geii-exp-stack">
+
+        <!-- ===== ALTERNANCE RTE ===== -->
+        <article class="geii-exp-card featured-exp" id="alternance-rte" data-exp-type="alternance">
+          <div class="exp-card-top">
+            <div>
+              <span class="exp-type-badge alt-badge">Alternance · 3e année (BUT 3)</span>
+              <h2 class="exp-role-title">Alternant assistant études et projets – Liaisons électriques souterraines</h2>
+              <p class="exp-company">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+                <strong>RTE — Réseau de transport d'électricité</strong> · Toulouse
+              </p>
+            </div>
+            <span class="exp-period">Sept. 2026 – Août 2027</span>
+          </div>
+
+          <div class="exp-two-cols">
+            <div class="exp-context">
+              <h3>Missions confiées &amp; Tâches réalisées</h3>
+              <ul class="exp-list">
+                <li><strong>Pilotage de projets :</strong> Appui au pilotage de projets de liaisons électriques souterraines haute tension.</li>
+                <li><strong>Consultations &amp; Achats :</strong> Préparation des commandes et constitution des dossiers de consultation des prestataires de travaux.</li>
+                <li><strong>Marchés de travaux :</strong> Participation au lancement et au suivi administratif et technique des marchés de travaux.</li>
+                <li><strong>Suivi d'exécution :</strong> Suivi opérationnel des différentes phases de réalisation des projets sur le terrain et en bureau d'études.</li>
+              </ul>
+            </div>
+
+            <div class="exp-competences-box">
+              <h3>Compétences &amp; Connaissances développées</h3>
+              <div class="comp-triad">
+                <div class="triad-item">
+                  <span class="triad-label">Savoirs</span>
+                  <p>Fonctionnement des réseaux de transport d'électricité, spécificités des liaisons souterraines et cadre des marchés de travaux.</p>
+                </div>
+                <div class="triad-item">
+                  <span class="triad-label">Savoir-faire</span>
+                  <p>Préparer des dossiers de consultation et des commandes, suivre le planning et l'avancement des phases d'un projet d'infrastructure.</p>
+                </div>
+                <div class="triad-item">
+                  <span class="triad-label">Savoir-être</span>
+                  <p>Rigueur documentaire, sens des responsabilités, coordination et communication claire avec les prestataires.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ONGLET MÉDIATHÈQUE ALTERNANCE -->
+          <div class="mediatheque-block">
+            <div class="mediatheque-bar">
+              <button type="button" class="mediatheque-tab-btn" aria-expanded="false" data-mediatheque="media-alternance">
+                <span class="m-tab-icon">🖼️</span>
+                <span>Médiathèque</span>
+                <span class="m-tab-count">2</span>
+                <svg class="m-tab-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <span class="mediatheque-hint">Cliquez sur l'onglet pour afficher les photos et vidéos du terrain</span>
+            </div>
+
+            <div class="mediatheque-panel" id="media-alternance" hidden>
+              <div class="exp-media-grid">
+                <figure class="exp-media-card">
+                  <img src="images/postesource.jpg" alt="Poste source RTE à Mont-de-Marsan" class="lightbox-trigger" loading="lazy" />
+                  <figcaption>Poste source RTE à Mont-de-Marsan</figcaption>
+                </figure>
+                <figure class="exp-media-card">
+                  <video controls muted playsinline preload="metadata" class="exp-video">
+                    <source src="images/trancheuse.mp4" type="video/mp4" />
+                    Votre navigateur ne supporte pas la lecture de vidéos.
+                  </video>
+                  <figcaption>Vidéo d'une trancheuse qui fait une tranchée, pose un câble, recouvre avec un peu de terre et un grillage avertisseur</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== STAGE ENEDIS ===== -->
+        <article class="geii-exp-card" id="stage-enedis" data-exp-type="stage">
+          <div class="exp-card-top">
+            <div>
+              <span class="exp-type-badge stage-badge">Stage de 2e année · 10 semaines</span>
+              <h2 class="exp-role-title">Stagiaire chargé d'études réseaux électriques</h2>
+              <p class="exp-company">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+                <strong>Enedis</strong> · Saint-Gaudens
+              </p>
+            </div>
+            <span class="exp-period">Avril 2026 – Juin 2026</span>
+          </div>
+
+          <div class="exp-two-cols">
+            <div class="exp-context">
+              <h3>Missions confiées &amp; Tâches réalisées</h3>
+              <ul class="exp-list">
+                <li><strong>Études techniques &amp; Chiffrage :</strong> Réalisation d'études techniques et de chiffrages pour des projets de création et de renouvellement d'ouvrages de distribution électrique.</li>
+                <li><strong>Demandes de raccordement :</strong> Analyse des besoins et suivi technique des demandes de raccordement en lien avec les clients.</li>
+                <li><strong>Coordination de chantier :</strong> Participation à la coordination des intervenants internes/externes et au suivi des chantiers jusqu'à la mise en service.</li>
+                <li><strong>Réception &amp; Conformité :</strong> Réception des chantiers et vérification de leur conformité aux règles techniques en vigueur.</li>
+              </ul>
+            </div>
+
+            <div class="exp-competences-box">
+              <h3>Compétences &amp; Connaissances développées</h3>
+              <div class="comp-triad">
+                <div class="triad-item">
+                  <span class="triad-label">Savoirs</span>
+                  <p>Normes et règles techniques des réseaux de distribution HTA/BT, principes de dimensionnement et de chiffrage d'ouvrages.</p>
+                </div>
+                <div class="triad-item">
+                  <span class="triad-label">Savoir-faire</span>
+                  <p>Analyser un besoin de raccordement, chiffrer une solution technique, coordonner des travaux et contrôler la conformité terrain.</p>
+                </div>
+                <div class="triad-item">
+                  <span class="triad-label">Savoir-être</span>
+                  <p>Sens du relationnel client, autonomie, vigilance sécurité et respect strict des procédures et délais.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ONGLET MÉDIATHÈQUE STAGE -->
+          <div class="mediatheque-block">
+            <div class="mediatheque-bar">
+              <button type="button" class="mediatheque-tab-btn" aria-expanded="false" data-mediatheque="media-stage">
+                <span class="m-tab-icon">🖼️</span>
+                <span>Médiathèque</span>
+                <span class="m-tab-count">2</span>
+                <svg class="m-tab-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <span class="mediatheque-hint">Cliquez sur l'onglet pour afficher les photos de mon stage</span>
+            </div>
+
+            <div class="mediatheque-panel" id="media-stage" hidden>
+              <div class="exp-media-grid">
+                <figure class="exp-media-card">
+                  <img src="images/poste.jpg" alt="Livraison d'un poste PAC (Poste à Couloir de manœuvre)" class="media-poste lightbox-trigger" loading="lazy" />
+                  <figcaption>Livraison d'un poste PAC (Poste à Couloir de manœuvre)</figcaption>
+                </figure>
+                <figure class="exp-media-card">
+                  <img src="images/travail.jpg" alt="Mon bureau pendant mon stage" class="lightbox-trigger" loading="lazy" />
+                  <figcaption>Mon bureau pendant mon stage</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">EM.</span>
+        <p>Enzo Morelli · BUT GEII (EME) · Alternant RTE<br>IUT de Tarbes — 2024-2027</p>
+      </div>
+      <div class="footer-center">
+        <nav class="footer-nav">
+          <a href="index.html#accueil">Présentation</a>
+          <a href="alternance-stage.html">Alternance &amp; Stage</a>
+          <a href="index.html#parcours">Parcours</a>
+          <a href="index.html#projets">Projets</a>
+          <a href="index.html#competences">Compétences</a>
+          <a href="index.html#activites">Activités</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-right">
+        <a href="https://fr.linkedin.com/in/enzo-morelli-185282347" target="_blank" rel="noopener" class="footer-social"
+          aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="mailto:enzomirell31@gmail.com" class="footer-social" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Enzo Morelli · Portfolio BUT GEII</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Aperçu Photo -->
+  <div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true" aria-label="Aperçu photo">
+    <button type="button" class="lightbox-close" aria-label="Fermer l'aperçu">&times;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Bouton retour en haut -->
+  <button id="backToTop" class="back-to-top" aria-label="Retour en haut de page" title="Retour en haut">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="m18 15-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
